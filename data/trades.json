@@ -505,5 +505,21 @@
     "notes": "",
     "mistakes": "",
     "image": "images/denis/2026-12-01-nasdaq-short-862040.png"
+  },
+  {
+    "id": "denis-2026-12-01-nasdaq-953907",
+    "trader": "Denis",
+    "date": "2026-12-01",
+    "symbol": "NASDAQ",
+    "direction": "SHORT",
+    "r": -1.1,
+    "setup": "SMC",
+    "session": "London",
+    "grade": "B",
+    "followedPlan": true,
+    "tags": [],
+    "notes": "",
+    "mistakes": "",
+    "image": "images/denis/2026-12-01-nasdaq-short-953907.png"
   }
 ]
