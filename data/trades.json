@@ -471,5 +471,23 @@
     "notes": "",
     "mistakes": "Din cauza la bank holiday miscarea a fost intoarsa",
     "image": "images/denis/2026-11-27-gbpchf-short-247679.png"
+  },
+  {
+    "id": "denis-2026-12-01-nasdaq-746141",
+    "trader": "Denis",
+    "date": "2026-12-01",
+    "symbol": "NASDAQ",
+    "direction": "LONG",
+    "r": 5.05,
+    "setup": "SMC",
+    "session": "New York",
+    "grade": "A+",
+    "followedPlan": true,
+    "tags": [
+      "Liq Sweep + POC + Market Structure"
+    ],
+    "notes": "",
+    "mistakes": "",
+    "image": "images/denis/2026-12-01-nasdaq-long-746141.png"
   }
 ]
