@@ -557,5 +557,23 @@
     "notes": "",
     "mistakes": "",
     "image": "images/denis/2026-12-03-nasdaq-short-445638.png"
+  },
+  {
+    "id": "denis-2026-12-03-nasdaq-210822",
+    "trader": "Denis",
+    "date": "2026-12-03",
+    "symbol": "NASDAQ",
+    "direction": "SHORT",
+    "r": 2.07,
+    "setup": "SMC",
+    "session": "London",
+    "grade": "B",
+    "followedPlan": true,
+    "tags": [
+      "Order Flow + FVG + Market Structure"
+    ],
+    "notes": "Setup B pentru ca nu aveam un sweep concret",
+    "mistakes": "",
+    "image": "images/denis/2026-12-03-nasdaq-short-210822.png"
   }
 ]
