@@ -521,5 +521,23 @@
     "notes": "",
     "mistakes": "",
     "image": "images/denis/2026-12-01-nasdaq-short-953907.png"
+  },
+  {
+    "id": "denis-2026-12-03-nasdaq-374945",
+    "trader": "Denis",
+    "date": "2026-12-03",
+    "symbol": "NASDAQ",
+    "direction": "LONG",
+    "r": 2.11,
+    "setup": "SMC",
+    "session": "London",
+    "grade": "B",
+    "followedPlan": true,
+    "tags": [
+      "Breaker Block + Order Flow + COCH"
+    ],
+    "notes": "",
+    "mistakes": "",
+    "image": "images/denis/2026-12-03-nasdaq-long-374945.png"
   }
 ]
