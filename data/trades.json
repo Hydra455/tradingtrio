@@ -539,5 +539,23 @@
     "notes": "",
     "mistakes": "",
     "image": "images/denis/2026-12-03-nasdaq-long-374945.png"
+  },
+  {
+    "id": "denis-2026-12-03-nasdaq-445638",
+    "trader": "Denis",
+    "date": "2026-12-03",
+    "symbol": "NASDAQ",
+    "direction": "SHORT",
+    "r": 4.27,
+    "setup": "SMC",
+    "session": "Asia",
+    "grade": "A+",
+    "followedPlan": true,
+    "tags": [
+      "Sweep + Order Flow"
+    ],
+    "notes": "",
+    "mistakes": "",
+    "image": "images/denis/2026-12-03-nasdaq-short-445638.png"
   }
 ]
